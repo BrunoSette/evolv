@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>EVOLV – Support</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f5f7fb;
+        color: #222;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 24px 16px 40px;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 32px;
+      }
+      h1 {
+        font-size: 2rem;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin-top: 24px;
+        border-bottom: 1px solid #e0e3f0;
+        padding-bottom: 4px;
+      }
+      p {
+        line-height: 1.5;
+        margin: 8px 0;
+      }
+      ul {
+        margin: 8px 0 8px 18px;
+        line-height: 1.5;
+      }
+      a {
+        color: #2563eb;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 16px 18px;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+        margin-bottom: 20px;
+      }
+      footer {
+        margin-top: 32px;
+        font-size: 0.85rem;
+        color: #666;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>EVOLV – Support</h1>
+        <p>Your visual body progress tracker.</p>
+      </header>
+
+      <section class="card">
+        <h2>About EVOLV</h2>
+        <p>
+          EVOLV is a simple and privacy-focused app that helps you track your
+          physical transformation using progress photos. Capture front, side,
+          and back pictures and review your evolution over time directly on your
+          device.
+        </p>
+        <ul>
+          <li>No account required</li>
+          <li>No cloud storage – photos stay on your device</li>
+          <li>Minimal interface focused on consistency and progress</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Help & Support</h2>
+        <p>
+          If you have any questions, issues, or suggestions, please contact us:
+        </p>
+        <p>
+          Email:
+          <a href="mailto:brunosette@gmail.com">brunosette@gmail.com</a>
+        </p>
+        <p>When you contact us, you can optionally include:</p>
+        <ul>
+          <li>Your device model (e.g., iPhone 15)</li>
+          <li>Your iOS version (e.g., iOS 18.0)</li>
+          <li>A short description of the issue</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <p><strong>1. Where are my photos stored?</strong></p>
+        <p>
+          All progress photos are stored locally on your device. EVOLV does not
+          upload your images to any external servers.
+        </p>
+
+        <p><strong>2. What happens if I delete the app?</strong></p>
+        <p>
+          If you delete the app, locally stored data and photos managed only by
+          EVOLV may be removed from your device. Please make sure you have any
+          backups you consider important (for example, via iCloud device
+          backups).
+        </p>
+
+        <p><strong>3. Do I need an account or login?</strong></p>
+        <p>
+          No. EVOLV is designed to work without accounts or passwords. Just
+          install the app and start tracking your progress.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Privacy Policy</h2>
+        <p>
+          To learn more about how EVOLV handles your data, please read our
+          Privacy Policy:
+        </p>
+        <p>
+          <a
+            href="https://your-domain.com/evolv-privacy.html"
+            target="_blank"
+            rel="noopener"
+          >
+            View EVOLV Privacy Policy
+          </a>
+        </p>
+      </section>
+
+      <footer>
+        <p>© <span id="year"></span> EVOLV. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
